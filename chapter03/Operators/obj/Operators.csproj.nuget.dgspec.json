@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/home/kitsune/web-dev/cs14net10/chapter03/Operators/Operators.csproj": {}
+    "/home/kitsune/web-dev/cs14net10-2/chapter03/Operators/Operators.csproj": {}
   },
   "projects": {
-    "/home/kitsune/web-dev/cs14net10/chapter03/Operators/Operators.csproj": {
+    "/home/kitsune/web-dev/cs14net10-2/chapter03/Operators/Operators.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/kitsune/web-dev/cs14net10/chapter03/Operators/Operators.csproj",
+        "projectUniqueName": "/home/kitsune/web-dev/cs14net10-2/chapter03/Operators/Operators.csproj",
         "projectName": "Operators",
-        "projectPath": "/home/kitsune/web-dev/cs14net10/chapter03/Operators/Operators.csproj",
+        "projectPath": "/home/kitsune/web-dev/cs14net10-2/chapter03/Operators/Operators.csproj",
         "packagesPath": "/home/kitsune/.nuget/packages/",
-        "outputPath": "/home/kitsune/web-dev/cs14net10/chapter03/Operators/obj/",
+        "outputPath": "/home/kitsune/web-dev/cs14net10-2/chapter03/Operators/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/home/kitsune/.nuget/NuGet/NuGet.Config"

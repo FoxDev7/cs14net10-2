@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/home/kitsune/web-dev/cs14net10/chapter03/SelectionStatements/SelectionStatements.csproj",
+      "projectUniqueName": "/home/kitsune/web-dev/cs14net10-2/chapter03/SelectionStatements/SelectionStatements.csproj",
       "projectName": "SelectionStatements",
-      "projectPath": "/home/kitsune/web-dev/cs14net10/chapter03/SelectionStatements/SelectionStatements.csproj",
+      "projectPath": "/home/kitsune/web-dev/cs14net10-2/chapter03/SelectionStatements/SelectionStatements.csproj",
       "packagesPath": "/home/kitsune/.nuget/packages/",
-      "outputPath": "/home/kitsune/web-dev/cs14net10/chapter03/SelectionStatements/obj/",
+      "outputPath": "/home/kitsune/web-dev/cs14net10-2/chapter03/SelectionStatements/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/home/kitsune/.nuget/NuGet/NuGet.Config"

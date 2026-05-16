@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/home/kitsune/web-dev/cs14net10/chapter03/IterationStatements/IterationStatements.csproj",
+      "projectUniqueName": "/home/kitsune/web-dev/cs14net10-2/chapter03/IterationStatements/IterationStatements.csproj",
       "projectName": "IterationStatements",
-      "projectPath": "/home/kitsune/web-dev/cs14net10/chapter03/IterationStatements/IterationStatements.csproj",
+      "projectPath": "/home/kitsune/web-dev/cs14net10-2/chapter03/IterationStatements/IterationStatements.csproj",
       "packagesPath": "/home/kitsune/.nuget/packages/",
-      "outputPath": "/home/kitsune/web-dev/cs14net10/chapter03/IterationStatements/obj/",
+      "outputPath": "/home/kitsune/web-dev/cs14net10-2/chapter03/IterationStatements/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/home/kitsune/.nuget/NuGet/NuGet.Config"
