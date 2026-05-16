@@ -1,0 +1,14 @@
+/home/kitsune/web-dev/cs14net10/chapter03/SelectionStatements/bin/Debug/net10.0/SelectionStatements
+/home/kitsune/web-dev/cs14net10/chapter03/SelectionStatements/bin/Debug/net10.0/SelectionStatements.deps.json
+/home/kitsune/web-dev/cs14net10/chapter03/SelectionStatements/bin/Debug/net10.0/SelectionStatements.runtimeconfig.json
+/home/kitsune/web-dev/cs14net10/chapter03/SelectionStatements/bin/Debug/net10.0/SelectionStatements.dll
+/home/kitsune/web-dev/cs14net10/chapter03/SelectionStatements/bin/Debug/net10.0/SelectionStatements.pdb
+/home/kitsune/web-dev/cs14net10/chapter03/SelectionStatements/obj/Debug/net10.0/SelectionStatements.GeneratedMSBuildEditorConfig.editorconfig
+/home/kitsune/web-dev/cs14net10/chapter03/SelectionStatements/obj/Debug/net10.0/SelectionStatements.AssemblyInfoInputs.cache
+/home/kitsune/web-dev/cs14net10/chapter03/SelectionStatements/obj/Debug/net10.0/SelectionStatements.AssemblyInfo.cs
+/home/kitsune/web-dev/cs14net10/chapter03/SelectionStatements/obj/Debug/net10.0/SelectionStatements.csproj.CoreCompileInputs.cache
+/home/kitsune/web-dev/cs14net10/chapter03/SelectionStatements/obj/Debug/net10.0/SelectionStatements.dll
+/home/kitsune/web-dev/cs14net10/chapter03/SelectionStatements/obj/Debug/net10.0/refint/SelectionStatements.dll
+/home/kitsune/web-dev/cs14net10/chapter03/SelectionStatements/obj/Debug/net10.0/SelectionStatements.pdb
+/home/kitsune/web-dev/cs14net10/chapter03/SelectionStatements/obj/Debug/net10.0/SelectionStatements.genruntimeconfig.cache
+/home/kitsune/web-dev/cs14net10/chapter03/SelectionStatements/obj/Debug/net10.0/ref/SelectionStatements.dll
